@@ -4,6 +4,9 @@ A frontend prototype for digitising the Alo Relief Trust document archive:
 upload documents in bulk, watch them move through processing, and review the
 records that came out uncertain.
 
+**▶ Live demo: [alo-archive.vercel.app](https://alo-archive.vercel.app)**. The
+archive lives in server memory, so the demo resets when the server restarts.
+
 > All nine features in scope are built and covered by tests. `ASSUMPTIONS.md`
 > records what was assumed, what was deliberately left out, and why.
 
@@ -55,7 +58,7 @@ npm run verify   # lint, formatting, types, colour contrast, tests, production b
 ## Seeing it at scale
 
 The brief is about an archive of roughly 100,000 documents, and nobody
-assessing this is going to drag 100,000 files onto a dropzone. **Load 100,000
+trying the app is going to drag 100,000 files onto a dropzone. **Load 100,000
 documents** on the overview page expands the corpus in place — the index
 builds in ~160 ms, and a filtered, sorted page request against the full
 100,000 rows returns in ~30–90 ms of server time.
